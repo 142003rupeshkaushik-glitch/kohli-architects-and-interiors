@@ -10,7 +10,7 @@
 @media (max-width: 1240px) {
   .primary-nav ul { gap: 1.1rem; }
   .nav-cta span { font-size: .78rem; }
-  .service { grid-template-columns: 3rem minmax(0, 180px) minmax(0, 1fr) auto; }
+  .service { grid-template-columns: minmax(0, 180px) minmax(0, 1fr) auto; }
 }
 
 /* ---------- Tablet landscape: switch to burger ---------- */
@@ -27,8 +27,8 @@
   .intro__grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
   .intro__figure { margin-top: 4rem; }
 
-  .service { grid-template-columns: 2.5rem minmax(0, 160px) minmax(0, 1fr); }
-  .service__actions { grid-column: 3; flex-direction: row; align-items: center; justify-content: flex-start; gap: 1.4rem; }
+  .service { grid-template-columns: minmax(0, 160px) minmax(0, 1fr); }
+  .service__actions { grid-column: 2; flex-direction: row; align-items: center; justify-content: flex-start; gap: 1.4rem; }
 
   .gallery__head { grid-template-columns: 1fr; }
   .gallery__disclaimer { grid-column: 1; grid-row: auto; max-width: 36rem; margin-top: 1rem; }
@@ -47,6 +47,11 @@
 
 /* ---------- Tablet portrait ---------- */
 @media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; min-height: 0; }
+  .hero__panel { padding: calc(var(--header-h) + 2.5rem) var(--gutter) 0; }
+  .hero__content { padding-block: 0 2.5rem; }
+  .hero__media { order: 2; height: 50vh; height: 50svh; min-height: 300px; }
+  .hero__meta { order: 3; }
   .intro__grid { grid-template-columns: 1fr; }
   .intro__figure { margin-top: 0; }
   .intro__figure .img-mask { aspect-ratio: 4 / 3.4; }
@@ -55,7 +60,7 @@
   /* Philosophy becomes a stacked editorial list with inline images */
   .philosophy__layout { grid-template-columns: 1fr; }
   .philosophy__visual { display: none; }
-  .principle { min-height: 0; grid-template-columns: 3rem 1fr; }
+  .principle { min-height: 0; }
   .principle__img-mobile { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-top: 1.6rem; }
   .principle .principle__num { color: var(--rose); }
   .principle .principle__title { color: var(--burgundy); }
@@ -76,28 +81,18 @@
   .wordmark__name { font-size: 1.28rem; }
   .wordmark__sub { font-size: .55rem; letter-spacing: .22em; }
 
-  .hero { min-height: 100svh; }
-  .hero__img { object-position: 70% 50%; }
-  .hero__shade {
-    background:
-      linear-gradient(0deg, rgba(92,47,60,.92) 0%, rgba(92,47,60,.55) 45%, rgba(40,35,38,.2) 75%),
-      linear-gradient(180deg, rgba(40,35,38,.5) 0%, rgba(40,35,38,0) 25%);
-  }
-  .hero__title { font-size: clamp(2.9rem, 13.4vw, 4rem); letter-spacing: -.04em; }
-  .hero__line--accent { padding-left: 0; }
-  .hero__line { white-space: normal; }
-  .hero__eyebrow { font-size: .66rem; letter-spacing: .18em; margin-bottom: 1.2rem; }
-  .hero__bottom { margin-top: 1.4rem; gap: 1.6rem; }
-  .hero__actions { width: 100%; display: grid; grid-template-columns: 1fr; }
+  .hero__title { font-size: clamp(2.7rem, 12.5vw, 3.6rem); letter-spacing: -.04em; }
+  .hero__eyebrow { font-size: .66rem; letter-spacing: .16em; margin-bottom: 1.2rem; }
+  .hero__actions { display: grid; grid-template-columns: 1fr; }
   .hero__actions .btn { width: 100%; }
   .hero__meta { font-size: .66rem; letter-spacing: .12em; }
-  .hero__meta > span:first-child { display: none; }
+  .hero__meta-place { display: none; }
   .scroll-cue__line { width: 40px; }
 
   .display { letter-spacing: -.03em; line-height: 1.04; }
   .eyebrow { margin-bottom: 1.2rem; letter-spacing: .18em; }
 
-  .principle { grid-template-columns: 1fr; gap: .6rem; padding: 2.2rem 0; }
+  .principle { padding: 2.2rem 0; }
 
   .band { padding: 1.1rem 0; }
 
@@ -105,7 +100,6 @@
     grid-template-columns: 1fr; gap: 1rem;
     padding: 2rem 0 2.2rem;
   }
-  .service__num { position: absolute; top: 2.6rem; left: .9rem; z-index: 2; padding: 0; background: var(--burgundy); color: var(--ivory); font-size: 1.1rem; padding: .1rem .6rem; }
   .service__thumb { aspect-ratio: 16 / 10; }
   .service__actions { grid-column: 1; justify-content: space-between; }
   .service:hover .service__title { transform: none; }
@@ -150,13 +144,13 @@
 }
 
 @media (max-width: 370px) {
-  .hero__title { font-size: 2.65rem; }
+  .hero__title { font-size: 2.5rem; }
   .wordmark__sub { letter-spacing: .16em; }
   .trust__big { font-size: 6.5rem; }
 }
 
 /* Short landscape phones */
 @media (max-height: 520px) and (orientation: landscape) {
-  .hero { min-height: 560px; }
+  .hero { min-height: 0; }
   .principle { min-height: 0; }
 }

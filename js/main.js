@@ -85,7 +85,6 @@
     const panel = drawer.querySelector('.drawer__panel');
     const els = {
       img: document.getElementById('drawerImg'),
-      num: document.getElementById('drawerNum'),
       title: document.getElementById('drawerTitle'),
       intro: document.getElementById('drawerIntro'),
       list: document.getElementById('drawerList'),
@@ -102,7 +101,6 @@
       lastFocus = trigger || document.activeElement;
       els.img.src = s.img;
       els.img.alt = s.alt;
-      els.num.textContent = s.num;
       els.title.textContent = s.title;
       els.intro.textContent = s.intro;
       els.list.innerHTML = '';

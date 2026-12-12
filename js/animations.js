@@ -56,7 +56,8 @@
   /* ---------- Hero entrance ---------- */
   const heroImg = document.querySelector('.hero__img');
   const heroTl = gsap.timeline({ delay: 0.15 });
-  if (heroImg) heroTl.fromTo(heroImg, { scale: 1.14 }, { scale: 1.03, duration: 2.8, ease: 'power2.out' }, 0);
+  heroTl.fromTo('.hero__media', { clipPath: 'inset(0% 0% 0% 100%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.6, ease: 'expo.inOut' }, 0);
+  if (heroImg) heroTl.fromTo(heroImg, { scale: 1.18 }, { scale: 1, duration: 2.6, ease: 'power2.out' }, 0.1);
   heroTl
     .add(() => header && header.classList.add('is-ready'), 0.25)
     .to('[data-hero-words] .split-word > span', { y: 0, duration: 1.25, ease: EASE, stagger: 0.085 }, 0.35)
@@ -64,14 +65,6 @@
     .fromTo('.hero__lede', { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 1.1 }, 1.05)
     .fromTo('[data-hero-btn]', { opacity: 0, y: 18 }, { opacity: 1, y: 0, duration: 0.9, stagger: 0.12 }, 1.2)
     .fromTo('.hero__meta', { opacity: 0 }, { opacity: 1, duration: 1 }, 1.4);
-
-  // Very gentle drift on the hero image while scrolling past it
-  if (heroImg) {
-    gsap.to('.hero__media', {
-      yPercent: 12, ease: 'none',
-      scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true }
-    });
-  }
 
   /* ---------- Section headings: masked word reveal ---------- */
   document.querySelectorAll('[data-split]').forEach(el => {

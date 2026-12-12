@@ -19,7 +19,7 @@
   .js [data-img-reveal] { clip-path: inset(100% 0 0 0); }
   .js .site-header { transform: translateY(-100%); }
   .js .site-header.is-ready { transform: none; }
-  .js .site-header.is-ready.is-hidden { transform: translateY(-100%); }
+  .js .hero__media { clip-path: inset(0 0 0 100%); }
 
   .js [data-stagger] > * { opacity: 0; transform: translateY(18px); }
 }
@@ -30,6 +30,7 @@
 .no-gsap .split-word > span { transform: none !important; }
 .no-gsap [data-img-reveal] { clip-path: none !important; }
 .no-gsap .site-header { transform: none !important; }
+.no-gsap .hero__media { clip-path: none !important; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
