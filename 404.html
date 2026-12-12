@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found | Kohli Architects and Interiors</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#713B4B">
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap">
+  <style>
+    :root { --burgundy:#713B4B; --rose:#A65F70; --blush:#DDAEAD; --ivory:#F7EEE5; --charcoal:#282326; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      font-family: Inter, system-ui, sans-serif; color: var(--ivory); background: var(--burgundy);
+      display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh;
+    }
+    .media { background: url("/assets/images/hero.webp") 62% 50% / cover no-repeat; position: relative; }
+    .media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(113,59,75,0) 50%, rgba(113,59,75,1)); }
+    main { padding: clamp(2rem, 6vw, 6rem); display: flex; flex-direction: column; justify-content: center; }
+    .brand { font-family: Manrope, sans-serif; font-weight: 800; letter-spacing: .2em; font-size: 1.3rem; margin-bottom: auto; color: var(--ivory); text-decoration: none; }
+    .code { font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(6rem, 16vw, 12rem); line-height: .85; letter-spacing: -.06em; color: transparent; -webkit-text-stroke: 1px var(--blush); margin: 2rem 0 1rem; }
+    h1 { font-family: Manrope, sans-serif; font-weight: 800; font-size: clamp(2rem, 4vw, 3.4rem); letter-spacing: -.035em; line-height: 1.05; margin: 0 0 1rem; }
+    h1 em { font-family: "Cormorant Garamond", serif; font-weight: 500; color: var(--blush); }
+    p { max-width: 30rem; line-height: 1.6; color: rgba(247,238,229,.85); margin: 0 0 2.2rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: .8rem; margin-bottom: auto; }
+    a.btn { display: inline-flex; align-items: center; min-height: 52px; padding: .9rem 1.5rem; font-family: Manrope, sans-serif; font-weight: 700; text-decoration: none; border: 1px solid var(--ivory); border-radius: 2px; transition: background-color .3s, color .3s; }
+    a.btn--solid { background: var(--ivory); color: var(--burgundy); }
+    a.btn--solid:hover { background: var(--blush); border-color: var(--blush); }
+    a.btn--ghost { color: var(--ivory); }
+    a.btn--ghost:hover { background: var(--ivory); color: var(--burgundy); }
+    a:focus-visible { outline: 2px solid var(--blush); outline-offset: 3px; }
+    @media (max-width: 760px) { body { grid-template-columns: 1fr; } .media { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="media" aria-hidden="true"></div>
+  <main>
+    <a class="brand" href="/">KOHLI</a>
+    <div class="code" aria-hidden="true">404</div>
+    <h1>This room has not <em>been designed yet.</em></h1>
+    <p>The page you are looking for does not exist or may have moved. Head back to the studio, or get in touch directly.</p>
+    <div class="actions">
+      <a class="btn btn--solid" href="/">Back to Home</a>
+      <a class="btn btn--ghost" href="tel:+919910921894">Call +91 99109 21894</a>
+    </div>
+  </main>
+</body>
+</html>
